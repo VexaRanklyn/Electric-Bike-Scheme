@@ -1,0 +1,37 @@
+# Robots.txt for E-Bike Scheme Pakistan Resource
+# Allow all search engine crawlers
+
+User-agent: *
+Allow: /
+Crawl-delay: 0
+
+# Sitemaps - both local and main site
+Sitemap: https://YOUR-PROJECT.vercel.app/sitemap.xml
+Sitemap: https://e-bikescheme.pk/sitemap.xml
+
+# Specific bot allowances
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: facebot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /

@@ -6,7 +6,7 @@
 
   <!-- Main page of this resource -->
   <url>
-    <loc>https://YOUR-PROJECT.vercel.app/</loc>
+    <loc>https://vexaranklyn.github.io/Electric-Bike-Scheme/</loc>
     <lastmod>2026-05-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -14,7 +14,7 @@
 
   <!-- Reference to index.html explicitly -->
   <url>
-    <loc>https://YOUR-PROJECT.vercel.app/index.html</loc>
+    <loc>https://vexaranklyn.github.io/Electric-Bike-Scheme/index.html</loc>
     <lastmod>2026-05-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
